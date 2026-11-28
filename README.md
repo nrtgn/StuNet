@@ -2,8 +2,11 @@
 
 **Technology Stack**
   React 19
+  
   TypeScript
+  
   Vite
+  
   Tailwind CSS v4
+  
   HTML5 and CSS3
-  Hash-based client-side routing
